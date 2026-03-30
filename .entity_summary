@@ -1,0 +1,3 @@
+- Kategorien (kategorien): kategorie_name[string/text], kategorie_beschreibung[string/textarea]
+- Personen (personen): vorname[string/text], nachname[string/text], email[string/email], telefon[string/tel], webseite[string/url], strasse[string/text], hausnummer[string/text], postleitzahl[string/text], stadt[string/text], aktiv[bool], alter[number], geburtsdatum[date/date], termin[date/datetimeminute], notizen[string/textarea], dokument[file], standort[geo], zugeordnete_kategorien[multipleapplookup/select]
+  → zugeordnete_kategorien links to app_id 69b4183fe070b28ce081a24e
